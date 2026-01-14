@@ -1,0 +1,443 @@
+<script>
+// 1. مجموع رقمين
+function sum(a, b) {
+  return a + b;
+}
+console.log('Sum = ' + sum(5, 3));
+
+// 2. ضرب رقمين
+function multiply(a, b) {
+  return a * b;
+}
+console.log('Multiply = ' + multiply(5, 3));
+
+// 3. هل الرقم زوجي
+function isEven(n) {
+  return n % 2 === 0;
+}
+console.log('Is Even (4) = ' + isEven(4));
+
+// 4. هل الرقم فردي
+function isOdd(n) {
+  return n % 2 !== 0;
+}
+console.log('Is Odd (7) = ' + isOdd(7));
+
+// 5. تحويل السنوات إلى أيام
+function yearsToDays(years) {
+  return years * 365;
+}
+console.log('Years to Days = ' + yearsToDays(2));
+
+// 6. فحص العمر
+function checkAge(age) {
+  return age >= 18 ? "Adult" : "Minor";
+}
+console.log('Age Status = ' + checkAge(20));
+
+// 7. القيمة المطلقة
+function getAbs(n) {
+  return Math.abs(n);
+}
+console.log('Absolute Value = ' + getAbs(-10));
+
+// 8. تحويل الساعات إلى ثواني
+function hoursToSeconds(hours) {
+  return hours * 3600;
+}
+console.log('Hours to Seconds = ' + hoursToSeconds(2));
+
+// 9. مساحة المثلث
+function triangleArea(base, height) {
+  return (base * height) / 2;
+}
+console.log('Triangle Area = ' + triangleArea(10, 5));
+
+// 10. باقي القسمة
+function remainder(a, b) {
+  return a % b;
+}
+console.log('Remainder = ' + remainder(10, 3));
+
+// 11. يقبل القسمة على 10
+function isDivisibleByTen(n) {
+  return n % 10 === 0;
+}
+console.log('Divisible by 10 = ' + isDivisibleByTen(50));
+
+// 12. مكعب الرقم
+function cube(n) {
+  return n ** 3;
+}
+console.log('Cube = ' + cube(3));
+
+// 13. رسالة ترحيب
+function greet(name) {
+  return `Hello ${name}`;
+}
+console.log(greet('Hussein'));
+
+// 14. هل النص فارغ
+function isEmpty(str) {
+  return str === "";
+}
+console.log('Is Empty = ' + isEmpty(""));
+
+// 15. طول النص
+function strLength(str) {
+  return str.length;
+}
+console.log('String Length = ' + strLength("JavaScript"));
+
+// 16. مقارنة نصين
+function compareStrings(str1, str2) {
+  return str1 === str2;
+}
+console.log('Compare Strings = ' + compareStrings("hi", "hi"));
+
+// 17. أصغر رقم
+function getMin(a, b) {
+  return a < b ? a : b;
+}
+console.log('Min = ' + getMin(4, 9));
+
+// 18. أكبر رقم
+function getMax(a, b) {
+  return a > b ? a : b;
+}
+console.log('Max = ' + getMax(4, 9));
+
+// 19. تحويل كم إلى متر
+function kmToMeters(km) {
+  return km * 1000;
+}
+console.log('KM to Meters = ' + kmToMeters(3));
+
+// 20. تحويل سليزيوس إلى فهرنهايت
+function celsiusToFahrenheit(c) {
+  return (c * 9/5) + 32;
+}
+console.log('Celsius to Fahrenheit = ' + celsiusToFahrenheit(25));
+
+
+//21
+function getFirstElement(arr) {
+  // نرجع أول عنصر مباشرة
+  return arr[0];
+}
+console.log(getFirstElement([1, 2, 3])); 
+
+
+//22
+function getLastElement(arr) {
+  // نرجع آخر عنصر باستخدام طول المصفوفة
+  return arr[arr.length - 1];
+}
+
+console.log(getLastElement([1, 2, 3])); 
+
+//23
+function sumArray(arr) {
+  let sum = 0; // متغير لتخزين المجموع
+  for (let i = 0; i < arr.length; i++) {
+    sum += arr[i]; // نجمع كل عنصر للمجموع
+  }
+  return sum; // نرجع المجموع النهائي
+}
+
+console.log(sumArray([1, 2, 3, 4, 5])); 
+
+//24
+function averageArray(arr) {
+  let sum = 0; // متغير لتخزين المجموع
+  for (let i = 0; i < arr.length; i++) {
+    sum += arr[i]; // نجمع كل عنصر
+  }
+  return sum / arr.length; // نقسم على عدد العناصر للحصول على المتوسط
+}
+
+console.log(averageArray([1, 2, 3, 4, 5])); 
+
+//25
+function findElement(arr, elem) {
+  for (let i = 0; i < arr.length; i++) {
+    if (arr[i] === elem) {
+      return true; // إذا وجدنا العنصر نرجع true فوراً
+    }
+  }
+  return false; // إذا ما وجدنا العنصر نرجع false
+}
+
+console.log(findElement([1, 2, 3, 4], 3)); 
+console.log(findElement([1, 2, 3, 4], 5)); 
+//26
+function filterEvens(arr) {
+  let result = []; // مصفوفة لتخزين الأرقام الزوجية
+  for (let i = 0; i < arr.length; i++) {
+    if (arr[i] % 2 === 0) {
+      result.push(arr[i]); // إذا الرقم زوجي، نضيفه للمصفوفة الجديدة
+    }
+  }
+  return result; // نرجع المصفوفة الجديدة
+}
+
+console.log(filterEvens([1, 2, 3, 4, 5, 6])); 
+
+//27
+function reverseArray(arr) {
+  let reversed = []; // مصفوفة لتخزين العناصر بالعكس
+  for (let i = arr.length - 1; i >= 0; i--) {
+    reversed.push(arr[i]); // نضيف العناصر من الأخير للأول
+  }
+  return reversed; // نرجع المصفوفة المقلوبة
+}
+
+console.log(reverseArray([1, 2, 3, 4])); 
+
+
+
+// 28. فنكشن تعكس النص (مثال: "abc" تصبح "cba")
+function reverseString(str) {
+let reverseString="";
+for(let i=str.length-1;i>=0;i--)
+{
+  reverseString+=str[i];
+}
+return reverseString;
+}
+console.log(reverseString("Hussein"));
+
+// 29. فنكشن تحول جميع حروف النص إلى حروف كبيرة (Uppercase)
+function toUpper(str) {
+  let result="";
+  for(let i=0;i<=str.length;i++)
+{
+  let code=str.charCodeAt(i);
+
+  if(code >=97 && code <=122)
+{
+  result+=String.fromCharCode(code -32);
+}
+}
+
+return result;
+}
+
+console.log(toUpper("hello world!")); 
+
+// 30. فنكشن تحذف المسافات من بداية ونهاية النص
+function trimString(str) {
+  let start = 0;
+  let end = str.length - 1;
+
+  while (str[start]===" ") {
+    start++;
+  }
+
+  while (str[end]===" ") {
+    end--;
+  }
+
+  let result = "";
+  for (let i = start; i <= end; i++) {
+    result += str[i];
+  }
+
+  return result;
+}
+console.log(trimString(" hussein ameen "))
+
+// 31. فنكشن تدمج مصفوفتين في مصفوفة واحدة
+function mergeArrays(arr1, arr2) {
+  var arr3=[];
+  for(let i=0;i<arr1.length;i++)
+{
+  arr3.push(arr1[i]);
+}
+for(let i=0;i<arr2.length;i++)
+{
+  arr3.push(arr2[i]);
+}
+return arr3;
+}
+console.log(mergeArrays([1,2,3],[4,5,6]));
+
+// 32. فنكشن تعيد أكبر رقم في مصفوفة
+function findMax(arr) {
+  let maxx=arr[0];
+  for(let i=0;i<arr.length;i++)
+{
+if(arr[i] > maxx)
+{
+  maxx=arr[i];
+}
+}
+return maxx;
+}
+console.log(findMax([1,2,3,4,5]));
+
+// 33. فنكشن تعيد أصغر رقم في مصفوفة
+function findMin(arr) {
+  let minn=arr[0];
+  for(let i=0;i<arr.length;i++)
+{
+if(arr[i] < minn)
+{
+  minn=arr[i];
+}
+}
+return minn;
+}
+console.log(findMin([1,2,3,4,5]));
+
+// 34. فنكشن تحسب عدد مرات تكرار حرف معين في نص
+function countChar(str, char) {
+  let count=0;
+  for(let i=0;i<str.length;i++)
+{
+  if(str[i]==char)
+{
+count++;
+}
+}
+return count;
+}
+console.log(countChar('hussein','s'));
+
+function splitToWords(str)
+{
+  let result=[];
+  let word="";
+
+  for(let i=0; i < str.length; i++)
+  {
+    if(str[i]!==" ")
+    {
+      word+=str[i];
+    }
+    else
+    {
+      if(word!== "")
+      {
+        result.push(word);
+        word = "";
+      }
+    }
+  }
+  if (word !== "") {
+    result.push(word);
+  }
+  return result;
+  }
+  console.log(splitToWords("hello world hussein"));
+
+// 36. فنكشن تتحقق إذا كانت المصفوفة تحتوي على رقم سالب
+function hasNegative(arr) 
+{
+  for(let i=0;i<arr.length;i++)
+  {
+    if(arr[i]<0)
+    return true;
+    
+  }
+  return false
+}
+console.log(hasNegative([1,2,3,4]));
+// 37. فنكشن تعيد مصفوفة تحتوي على أطوال الكلمات في مصفوفة نصوص
+function wordsLengths(arr) {
+  let result = [];
+  for (let i = 0; i < arr.length; i++) {
+    result.push(arr[i].length);
+  }
+  return result;
+}
+console.log(wordsLengths(["hello", "world", "Hussein"]));
+
+// 38. فنكشن تحول مصفوفة من الأرقام إلى نصوص
+function numsToStrings(arr) {
+  let result = [];
+  for (let i = 0; i < arr.length; i++) {
+    result.push(String(arr[i])); // أو arr[i] + ""
+  }
+  return result;
+}
+console.log(numsToStrings([1, 2, 3, 100])); 
+
+
+// 39. فنكشن تعيد النص مكرر n من المرات
+function repeatStr(str, n) {
+  let result = "";
+  for (let i = 0; i < n; i++) {
+    result += str;
+  }
+  return result;
+}
+console.log(repeatStr("hi", 3)); 
+
+// 40. فنكشن تحذف العنصر الأخير من المصفوفة وتعيد المصفوفة الجديدة
+function removeLast(arr) {
+  let result = [];
+  for (let i = 0; i < arr.length - 1; i++) {
+    result.push(arr[i]);
+  }
+  return result;
+}
+console.log(removeLast([1, 2, 3, 4])); 
+
+// 41. فنكشن تحسب مضروب الرقم (Factorial)
+function factorial(n) 
+{
+  let fact=1;
+  for(let i=n;i>=1;i--)
+  {
+    fact*=i;
+  }
+  return fact;
+}
+console.log(factorial(5));
+
+// 42. فنكشن تولد رقماً عشوائياً بين 1 و 10
+function randomTen() {
+  let randNumber=0;
+    randNumber = Math.random()*10;
+  return randNumber;
+}
+console.log(randomTen());
+
+// 43. فنكشن تتحقق إذا كان النص ينتهي بحرف معين
+function endsWith(str, char) {
+    if(char===str[str.length-1])
+    return true;
+  return false;
+}
+console.log(endsWith("hussein",'n'));
+
+// 44. فنكشن تحسب عدد حروف العلة (a, e, i, o, u) في نص
+function countVowels(str) {
+  vowelCount=0;
+  for(let i=0;i<str.length;i++)
+  {
+    if(str[i]==='a' || str[i]=='e' || str[i]==='i' || str[i]==='u' || str[i]==='o')
+    vowelCount++;
+  }
+  return vowelCount;
+}
+console.log(countVowels("hussein"))
+
+// 45. فنكشن تحذف العناصر المكررة من المصفوفة
+function removeDuplicates(arr) {
+  var arrayWithoutDuplicates=[];
+  for(let i=0;i<arr.length;i++)
+  {
+    if(!arrayWithoutDuplicates.includes(arr[i]))
+    {
+      arrayWithoutDuplicates.push(arr[i]);
+    }
+  }
+  return arrayWithoutDuplicates;
+}
+console.log(removeDuplicates([1,1,2,3,4,4]));
+
+
+
+</script>
