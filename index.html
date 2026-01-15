@@ -438,6 +438,39 @@ function removeDuplicates(arr) {
 }
 console.log(removeDuplicates([1,1,2,3,4,4]));
 
+// 46. فنكشن ترتب المصفوفة تصاعدياً
+function sortAsc(arr) {
+  return arr.sort((a, b) => a - b);
+}
+console.log(sortAsc([5, 2, 9, 1]));
+
+// 47. فنكشن ترتب المصفوفة تنازلياً
+function sortDesc(arr) {
+  return arr.sort((a, b) => b - a);
+}
+console.log(sortDesc([5, 2, 9, 1]));
+
+// 48. فنكشن تتحقق إذا كانت الكلمة "Palindrome" (تقرأ من الجهتين نفس الشيء)
+function isPalindrome(str) {
+  return str === str.split('').reverse().join('');
+}
+console.log(isPalindrome("level")); // true
+console.log(isPalindrome("hello")); // false
+
+// 49. فنكشن تحول أول حرف من كل كلمة إلى حرف كبير
+function capitalizeWords(str) {
+  return str
+    .split(" ")
+    .map(word => word[0].toUpperCase() + word.slice(1))
+    .join(" ");
+}
+console.log(capitalizeWords("hello world from js"));
+
+// 50. فنكشن تعيد الأرقام المشتركة بين مصفوفتين
+function getIntersection(arr1, arr2) {
+  return arr1.filter(item => arr2.includes(item));
+}
+console.log(getIntersection([1,2,3,4], [3,4,5]));
 
 
 </script>
